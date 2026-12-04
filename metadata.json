@@ -1,0 +1,6 @@
+{
+  "name": "Cofre Vivo",
+  "description": "Aplicativo de educação financeira infantil com tarefas domésticas, salário por metas, divisão em 3 potes (Doação, Investimentos e Gastos Livres) e controle parental por PIN ou biometria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
